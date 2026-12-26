@@ -1,7 +1,5 @@
-# Wholesale-Customer-Segmentation-Unsupervised-Clustering
-Wholesale Customer Segmentation Using K-Means, DBSCAN, and Hierarchical Clustering
-
 # Wholesale Customer Segmentation Using Machine Learning
+Wholesale Customer Segmentation Using K-Means, DBSCAN, and Hierarchical Clustering
 
 ## Project Overview
 This AIM PG Diploma in AI & ML capstone explores customer purchasing patterns using unsupervised machine learning. It compares K-Means, DBSCAN and Ward Hierarchical Clustering, profiles the resulting customer segments, and proposes a controlled commercial pilot. The findings are descriptive, not evidence of increased sales or causal customer behaviour.
